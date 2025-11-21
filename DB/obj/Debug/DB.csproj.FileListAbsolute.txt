@@ -1,0 +1,8 @@
+M:\webAPI\DB\DB\obj\Debug\DB.csproj.AssemblyReference.cache
+M:\webAPI\DB\DB\obj\Debug\DB.csproj.CoreCompileInputs.cache
+M:\webAPI\DB\DB\bin\Debug\DB.exe.config
+M:\webAPI\DB\DB\bin\Debug\DB.exe
+M:\webAPI\DB\DB\bin\Debug\DB.pdb
+M:\webAPI\DB\DB\obj\Debug\DB.exe
+M:\webAPI\DB\DB\obj\Debug\DB.pdb
+M:\webAPI\DB\DB\obj\Debug\DB.exe.config
